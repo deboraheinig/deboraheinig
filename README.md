@@ -3,8 +3,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-  <img align="left" src="assets/card-light.svg" width="440" alt="Deborah Heinig, software engineer and UX designer. Work: developer portals for clients in fintech, aviation, energy, insurance, healthcare and more, from Figma to production code. Education: BSc in Computer Science, Univali, thesis on assistive tech in higher education. Stack: TypeScript, React, Next.js, Tailwind, Figma, Kotlin.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <img align="left" src="assets/profile-light.svg" width="440" alt="Deborah Heinig, software engineer and UX designer. Work: developer portals for clients in fintech, aviation, energy, insurance, healthcare and more, from Figma to production code. Education: BSc in Computer Science, Univali, thesis on assistive tech in higher education. Stack: TypeScript, React, Next.js, Tailwind, Figma, Kotlin.">
 </picture>
 
 <h3>⋆˚࿔ a bit about me</h3>

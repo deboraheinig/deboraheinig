@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 146" width="880" height="146">
+<title>On GitHub: 5 years on GitHub, 37 public repositories, 9 languages. Languages: Kotlin 30%, JavaScript 22%, Java 13%, C++ 9%, CSS 9%, Other 17%.</title>
+<rect x="0.5" y="0.5" width="879" height="145" rx="18" fill="#15131d" stroke="#2d2840"/>
+<text x="24" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#b3a1f5">On GitHub</text>
+<text x="24" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#ece9f6">5</text>
+<text x="24" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ece9f6">years on GitHub</text>
+<text x="24" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#a9a4bd">since Nov 2021</text>
+<text x="176" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#ece9f6">37</text>
+<text x="176" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ece9f6">public repositories</text>
+<text x="176" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#a9a4bd">my own, no forks</text>
+<text x="328" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#ece9f6">9</text>
+<text x="328" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ece9f6">languages</text>
+<text x="328" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#a9a4bd">across those repositories</text>
+<text x="482" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#b3a1f5">Languages in my public repos</text>
+<clipPath id="bar"><rect x="482" y="58" width="374" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect x="482.0" y="58" width="111.8" height="10" fill="#d4c9fb"/>
+<rect x="595.8" y="58" width="79.3" height="10" fill="#b3a1f5"/>
+<rect x="677.1" y="58" width="46.8" height="10" fill="#9a83ee"/>
+<rect x="725.9" y="58" width="30.5" height="10" fill="#7f66e0"/>
+<rect x="758.4" y="58" width="30.5" height="10" fill="#6650d6"/>
+<rect x="791.0" y="58" width="65.0" height="10" fill="#5a5670"/>
+</g>
+<circle cx="487" cy="95" r="5" fill="#d4c9fb"/>
+<text x="498" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#ece9f6">Kotlin <tspan fill="#a9a4bd">30%</tspan></text>
+<circle cx="601" cy="95" r="5" fill="#b3a1f5"/>
+<text x="612" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#ece9f6">JavaScript <tspan fill="#a9a4bd">22%</tspan></text>
+<circle cx="745.4" cy="95" r="5" fill="#9a83ee"/>
+<text x="756.4" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#ece9f6">Java <tspan fill="#a9a4bd">13%</tspan></text>
+<circle cx="487" cy="119" r="5" fill="#7f66e0"/>
+<text x="498" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#ece9f6">C++ <tspan fill="#a9a4bd">9%</tspan></text>
+<circle cx="601" cy="119" r="5" fill="#6650d6"/>
+<text x="612" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#ece9f6">CSS <tspan fill="#a9a4bd">9%</tspan></text>
+<circle cx="745.4" cy="119" r="5" fill="#5a5670"/>
+<text x="756.4" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#ece9f6">Other <tspan fill="#a9a4bd">17%</tspan></text>
+</svg>

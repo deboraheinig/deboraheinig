@@ -27,6 +27,6 @@
 <br clear="left">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="On GitHub since November 2021, with my public repositories and the languages in them. Updated daily.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg">
+  <img src="assets/github-light.svg" width="100%" alt="On GitHub since November 2021, with my public repositories and the languages in them. Updated daily.">
 </picture>

@@ -131,5 +131,5 @@ ${p.join("\n")}
 `;
 };
 
-for (const [name, t] of Object.entries(themes)) writeFileSync(`assets/stats-${name}.svg`, card(t));
+for (const [name, t] of Object.entries(themes)) writeFileSync(`assets/github-${name}.svg`, card(t));
 console.log(sections.map(([, title, rows]) => `${title}: ${rows.join(" / ")}`).join("\n"), "\n", top.map(label).join(" | "));

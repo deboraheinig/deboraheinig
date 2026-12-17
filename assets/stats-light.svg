@@ -1,35 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 146" width="880" height="146">
-<title>On GitHub: 5 years on GitHub, 37 public repositories, 9 languages. Languages: Kotlin 30%, JavaScript 22%, Java 13%, C++ 9%, CSS 9%, Other 17%.</title>
-<rect x="0.5" y="0.5" width="879" height="145" rx="18" fill="#ffffff" stroke="#ddd3fb"/>
-<text x="24" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#6650d6">On GitHub</text>
-<text x="24" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#2f3747">5</text>
-<text x="24" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2f3747">years on GitHub</text>
-<text x="24" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#5e6574">since Nov 2021</text>
-<text x="176" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#2f3747">37</text>
-<text x="176" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2f3747">public repositories</text>
-<text x="176" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#5e6574">my own, no forks</text>
-<text x="328" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#2f3747">9</text>
-<text x="328" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2f3747">languages</text>
-<text x="328" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#5e6574">across those repositories</text>
-<text x="482" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#6650d6">Languages in my public repos</text>
-<clipPath id="bar"><rect x="482" y="58" width="374" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
-<rect x="482.0" y="58" width="111.8" height="10" fill="#6650d6"/>
-<rect x="595.8" y="58" width="79.3" height="10" fill="#8f74ec"/>
-<rect x="677.1" y="58" width="46.8" height="10" fill="#b3a1f5"/>
-<rect x="725.9" y="58" width="30.5" height="10" fill="#cfc3f8"/>
-<rect x="758.4" y="58" width="30.5" height="10" fill="#e4dcfc"/>
-<rect x="791.0" y="58" width="65.0" height="10" fill="#cdd1d9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304">
+<title>Activity: 425 commits, 1 pull request opened, 1 issue opened, Committed to 34 repositories. Community: Followed by 19 people, Following 6 people, 5 years on GitHub, Joined in Nov 2021. Repositories: 37 public repositories, 1 star, 2 forks, 51.6 MB stored. Languages: Kotlin 7 repos, JavaScript 5 repos, Java 3 repos, C++ 2 repos, CSS 2 repos, Other 4 repos.</title>
+<rect x="0.5" y="0.5" width="879" height="303" rx="18" fill="#ffffff" stroke="#ddd3fb"/>
+<g transform="translate(28 33)" fill="none" stroke="#6650d6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h2.5l1.5-3.5 2 7 1.5-3.5H11"/></g>
+<text x="48" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#6650d6">Activity</text>
+<g transform="translate(29 63)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="48" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">425 commits</text>
+<g transform="translate(29 87)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="48" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">1 pull request opened</text>
+<g transform="translate(29 111)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="48" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">1 issue opened</text>
+<g transform="translate(29 135)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="48" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Committed to 34 repositories</text>
+<g transform="translate(302.6666666666667 33)" fill="none" stroke="#6650d6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.5" cy="4" r="2"/><path d="M1 10.5c0-2 1.6-3.3 3.5-3.3S8 8.5 8 10.5"/><path d="M8 2.2a2 2 0 0 1 0 3.6M9.3 7.4c1 .4 1.7 1.5 1.7 3.1"/></g>
+<text x="322.6666666666667" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#6650d6">Community</text>
+<g transform="translate(303.6666666666667 63)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="322.6666666666667" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Followed by 19 people</text>
+<g transform="translate(303.6666666666667 87)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="322.6666666666667" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Following 6 people</text>
+<g transform="translate(303.6666666666667 111)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="322.6666666666667" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">5 years on GitHub</text>
+<g transform="translate(303.6666666666667 135)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="322.6666666666667" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Joined in Nov 2021</text>
+<g transform="translate(577.3333333333334 33)" fill="none" stroke="#6650d6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2.5A1.5 1.5 0 0 1 3.5 1H10v8.5H3.5A1.5 1.5 0 0 0 2 11z"/><path d="M2 11a1.5 1.5 0 0 0 1.5-1.5"/></g>
+<text x="597.3333333333334" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#6650d6">Repositories</text>
+<g transform="translate(578.3333333333334 63)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="597.3333333333334" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">37 public repositories</text>
+<g transform="translate(578.3333333333334 87)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="597.3333333333334" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">1 star</text>
+<g transform="translate(578.3333333333334 111)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="597.3333333333334" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">2 forks</text>
+<g transform="translate(578.3333333333334 135)" fill="none" stroke="#5e6574" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/></g>
+<text x="597.3333333333334" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">51.6 MB stored</text>
+<line x1="28" y1="166" x2="852" y2="166" stroke="#ddd3fb"/>
+<g transform="translate(28 187)" fill="none" stroke="#6650d6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3L1 6l3 3M8 3l3 3-3 3"/></g>
+<text x="48" y="198" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#6650d6">Main language of each public repo</text>
+<clipPath id="bar"><rect x="28" y="214" width="824" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect x="28.0" y="214" width="248.8" height="10" fill="#6650d6"/>
+<rect x="278.8" y="214" width="177.1" height="10" fill="#8f74ec"/>
+<rect x="457.9" y="214" width="105.5" height="10" fill="#b3a1f5"/>
+<rect x="565.4" y="214" width="69.7" height="10" fill="#cfc3f8"/>
+<rect x="637.0" y="214" width="69.7" height="10" fill="#e4dcfc"/>
+<rect x="708.7" y="214" width="143.3" height="10" fill="#cdd1d9"/>
 </g>
-<circle cx="487" cy="95" r="5" fill="#6650d6"/>
-<text x="498" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Kotlin <tspan fill="#5e6574">30%</tspan></text>
-<circle cx="601" cy="95" r="5" fill="#8f74ec"/>
-<text x="612" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">JavaScript <tspan fill="#5e6574">22%</tspan></text>
-<circle cx="745.4" cy="95" r="5" fill="#b3a1f5"/>
-<text x="756.4" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Java <tspan fill="#5e6574">13%</tspan></text>
-<circle cx="487" cy="119" r="5" fill="#cfc3f8"/>
-<text x="498" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">C++ <tspan fill="#5e6574">9%</tspan></text>
-<circle cx="601" cy="119" r="5" fill="#e4dcfc"/>
-<text x="612" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">CSS <tspan fill="#5e6574">9%</tspan></text>
-<circle cx="745.4" cy="119" r="5" fill="#cdd1d9"/>
-<text x="756.4" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Other <tspan fill="#5e6574">17%</tspan></text>
+<circle cx="33" cy="247" r="5" fill="#6650d6"/>
+<text x="46" y="252" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Kotlin <tspan fill="#5e6574">7 repos, 30%</tspan></text>
+<circle cx="307.6666666666667" cy="247" r="5" fill="#8f74ec"/>
+<text x="320.6666666666667" y="252" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">JavaScript <tspan fill="#5e6574">5 repos, 22%</tspan></text>
+<circle cx="582.3333333333334" cy="247" r="5" fill="#b3a1f5"/>
+<text x="595.3333333333334" y="252" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Java <tspan fill="#5e6574">3 repos, 13%</tspan></text>
+<circle cx="33" cy="271" r="5" fill="#cfc3f8"/>
+<text x="46" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">C++ <tspan fill="#5e6574">2 repos, 9%</tspan></text>
+<circle cx="307.6666666666667" cy="271" r="5" fill="#e4dcfc"/>
+<text x="320.6666666666667" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">CSS <tspan fill="#5e6574">2 repos, 9%</tspan></text>
+<circle cx="582.3333333333334" cy="271" r="5" fill="#cdd1d9"/>
+<text x="595.3333333333334" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#2f3747">Other <tspan fill="#5e6574">4 repos, 17%</tspan></text>
 </svg>
